@@ -1,0 +1,36 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "produccion",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "propietario",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "animal",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "fecha",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "actividades",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "propietario",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "fecha",
+          "order": "ASCENDING"
+        }
+      ]
+    }
+  ]
+}

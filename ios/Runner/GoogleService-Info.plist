@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>227999926749-ikdodcd4jq7cajthplpm9cvo22iujg27.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.227999926749-ikdodcd4jq7cajthplpm9cvo22iujg27</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>227999926749-nk2p5l1725s7ocstk5q189mkglr17he9.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyB4NNCKXMhN7UH-Zn5KOfgcas5EZeAiLDA</string>
+	<key>GCM_SENDER_ID</key>
+	<string>227999926749</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.mycompany.agrovetapp</string>
+	<key>PROJECT_ID</key>
+	<string>agrovet-app-6f1cc</string>
+	<key>STORAGE_BUCKET</key>
+	<string>agrovet-app-6f1cc.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:227999926749:ios:0d2a035af7e3bb7951ce34</string>
+</dict>
+</plist>

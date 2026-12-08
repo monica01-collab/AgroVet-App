@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "227999926749",
+    "project_id": "agrovet-app-6f1cc",
+    "storage_bucket": "agrovet-app-6f1cc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:227999926749:android:3b311aace451b12f51ce34",
+        "android_client_info": {
+          "package_name": "com.mycompany.agrovetapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "227999926749-nk2p5l1725s7ocstk5q189mkglr17he9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mycompany.agrovetapp",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "227999926749-o0mjthr35v8udcufj5qsomjves298m7r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAb49kGyXqoaiF3pVk7W3BK7e1JBb9Opzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "227999926749-o0mjthr35v8udcufj5qsomjves298m7r.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "227999926749-ikdodcd4jq7cajthplpm9cvo22iujg27.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mycompany.agrovetapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
