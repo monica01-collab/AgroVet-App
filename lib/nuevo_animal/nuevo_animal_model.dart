@@ -18,6 +18,7 @@ class NuevoAnimalModel extends FlutterFlowModel<NuevoAnimalWidget> {
   FocusNode? textFieldFocusNode3;
   TextEditingController? textController3;
   String? Function(BuildContext, String?)? textController3Validator;
+  DateTime? datePicked;
   // State field(s) for DropDown widget.
   String? dropDownValue1;
   FormFieldController<String>? dropDownValueController1;

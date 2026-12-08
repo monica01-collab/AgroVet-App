@@ -21,8 +21,6 @@ class NuevaActividadModel extends FlutterFlowModel<NuevaActividadWidget> {
   FormFieldController<String>? dropDownValueController2;
   DateTime? datePicked1;
   DateTime? datePicked2;
-  DateTime? datePicked3;
-  DateTime? datePicked4;
   // Stores action output result for [Backend Call - API (PronosticoSanCarlos)] action in Button widget.
   ApiCallResponse? clima;
 

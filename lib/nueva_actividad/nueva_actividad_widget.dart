@@ -350,101 +350,18 @@ class _NuevaActividadWidgetState extends State<NuevaActividadWidget> {
                           child: Padding(
                             padding: EdgeInsetsDirectional.fromSTEB(
                                 11.0, 0.0, 11.0, 0.0),
-                            child: InkWell(
-                              splashColor: Colors.transparent,
-                              focusColor: Colors.transparent,
-                              hoverColor: Colors.transparent,
-                              highlightColor: Colors.transparent,
-                              onTap: () async {
-                                final _datePicked2Date = await showDatePicker(
-                                  context: context,
-                                  initialDate: getCurrentTimestamp,
-                                  firstDate: getCurrentTimestamp,
-                                  lastDate: DateTime(2050),
-                                  builder: (context, child) {
-                                    return wrapInMaterialDatePickerTheme(
-                                      context,
-                                      child!,
-                                      headerBackgroundColor:
-                                          FlutterFlowTheme.of(context).primary,
-                                      headerForegroundColor:
-                                          FlutterFlowTheme.of(context).info,
-                                      headerTextStyle: FlutterFlowTheme.of(
-                                              context)
-                                          .headlineLarge
-                                          .override(
-                                            font: GoogleFonts.interTight(
-                                              fontWeight: FontWeight.w600,
-                                              fontStyle:
-                                                  FlutterFlowTheme.of(context)
-                                                      .headlineLarge
-                                                      .fontStyle,
-                                            ),
-                                            fontSize: 32.0,
-                                            letterSpacing: 0.0,
-                                            fontWeight: FontWeight.w600,
-                                            fontStyle:
-                                                FlutterFlowTheme.of(context)
-                                                    .headlineLarge
-                                                    .fontStyle,
-                                          ),
-                                      pickerBackgroundColor:
-                                          FlutterFlowTheme.of(context)
-                                              .secondaryBackground,
-                                      pickerForegroundColor:
-                                          FlutterFlowTheme.of(context)
-                                              .primaryText,
-                                      selectedDateTimeBackgroundColor:
-                                          FlutterFlowTheme.of(context).primary,
-                                      selectedDateTimeForegroundColor:
-                                          FlutterFlowTheme.of(context).info,
-                                      actionButtonForegroundColor:
-                                          FlutterFlowTheme.of(context)
-                                              .primaryText,
-                                      iconSize: 24.0,
-                                    );
-                                  },
-                                );
-
-                                if (_datePicked2Date != null) {
-                                  safeSetState(() {
-                                    _model.datePicked2 = DateTime(
-                                      _datePicked2Date.year,
-                                      _datePicked2Date.month,
-                                      _datePicked2Date.day,
-                                    );
-                                  });
-                                } else if (_model.datePicked2 != null) {
-                                  safeSetState(() {
-                                    _model.datePicked2 = getCurrentTimestamp;
-                                  });
-                                }
-                                _model.fechaAct = _model.datePicked2;
-                                safeSetState(() {});
-                              },
-                              child: Row(
-                                mainAxisSize: MainAxisSize.max,
-                                mainAxisAlignment:
-                                    (FFMainAxisAlignment.spaceBetween)
-                                        .flutterValue,
-                                children: [
-                                  Text(
-                                    dateTimeFormat(
-                                        "dd/MM/yyyy", _model.fechaAct),
-                                    style: FlutterFlowTheme.of(context)
-                                        .bodyMedium
-                                        .override(
-                                          font: GoogleFonts.inter(
-                                            fontWeight:
-                                                FlutterFlowTheme.of(context)
-                                                    .bodyMedium
-                                                    .fontWeight,
-                                            fontStyle:
-                                                FlutterFlowTheme.of(context)
-                                                    .bodyMedium
-                                                    .fontStyle,
-                                          ),
-                                          letterSpacing: 0.0,
+                            child: Row(
+                              mainAxisSize: MainAxisSize.max,
+                              mainAxisAlignment:
+                                  (FFMainAxisAlignment.spaceBetween)
+                                      .flutterValue,
+                              children: [
+                                Text(
+                                  dateTimeFormat("dd/MM/yyyy", _model.fechaAct),
+                                  style: FlutterFlowTheme.of(context)
+                                      .bodyMedium
+                                      .override(
+                                        font: GoogleFonts.inter(
                                           fontWeight:
                                               FlutterFlowTheme.of(context)
                                                   .bodyMedium
@@ -454,15 +371,22 @@ class _NuevaActividadWidgetState extends State<NuevaActividadWidget> {
                                                   .bodyMedium
                                                   .fontStyle,
                                         ),
-                                  ),
-                                  Icon(
-                                    Icons.calendar_today_outlined,
-                                    color: FlutterFlowTheme.of(context)
-                                        .primaryText,
-                                    size: 18.0,
-                                  ),
-                                ],
-                              ),
+                                        letterSpacing: 0.0,
+                                        fontWeight: FlutterFlowTheme.of(context)
+                                            .bodyMedium
+                                            .fontWeight,
+                                        fontStyle: FlutterFlowTheme.of(context)
+                                            .bodyMedium
+                                            .fontStyle,
+                                      ),
+                                ),
+                                Icon(
+                                  Icons.calendar_today_outlined,
+                                  color:
+                                      FlutterFlowTheme.of(context).primaryText,
+                                  size: 18.0,
+                                ),
+                              ],
                             ),
                           ),
                         ),
@@ -503,7 +427,7 @@ class _NuevaActividadWidgetState extends State<NuevaActividadWidget> {
                         hoverColor: Colors.transparent,
                         highlightColor: Colors.transparent,
                         onTap: () async {
-                          final _datePicked3Time = await showTimePicker(
+                          final _datePicked2Time = await showTimePicker(
                             context: context,
                             initialTime: TimeOfDay.fromDateTime(
                                 (_model.horaAct ?? DateTime.now())),
@@ -546,22 +470,22 @@ class _NuevaActividadWidgetState extends State<NuevaActividadWidget> {
                               );
                             },
                           );
-                          if (_datePicked3Time != null) {
+                          if (_datePicked2Time != null) {
                             safeSetState(() {
-                              _model.datePicked3 = DateTime(
+                              _model.datePicked2 = DateTime(
                                 (_model.horaAct ?? DateTime.now()).year,
                                 (_model.horaAct ?? DateTime.now()).month,
                                 (_model.horaAct ?? DateTime.now()).day,
-                                _datePicked3Time.hour,
-                                _datePicked3Time.minute,
+                                _datePicked2Time.hour,
+                                _datePicked2Time.minute,
                               );
                             });
-                          } else if (_model.datePicked3 != null) {
+                          } else if (_model.datePicked2 != null) {
                             safeSetState(() {
-                              _model.datePicked3 = _model.horaAct;
+                              _model.datePicked2 = _model.horaAct;
                             });
                           }
-                          _model.horaAct = _model.datePicked3;
+                          _model.horaAct = _model.datePicked2;
                           safeSetState(() {});
                         },
                         child: Container(
@@ -583,100 +507,18 @@ class _NuevaActividadWidgetState extends State<NuevaActividadWidget> {
                           child: Padding(
                             padding: EdgeInsetsDirectional.fromSTEB(
                                 11.0, 0.0, 11.0, 0.0),
-                            child: InkWell(
-                              splashColor: Colors.transparent,
-                              focusColor: Colors.transparent,
-                              hoverColor: Colors.transparent,
-                              highlightColor: Colors.transparent,
-                              onTap: () async {
-                                final _datePicked4Time = await showTimePicker(
-                                  context: context,
-                                  initialTime: TimeOfDay.fromDateTime(
-                                      (_model.horaAct ?? DateTime.now())),
-                                  builder: (context, child) {
-                                    return wrapInMaterialTimePickerTheme(
-                                      context,
-                                      child!,
-                                      headerBackgroundColor:
-                                          FlutterFlowTheme.of(context).primary,
-                                      headerForegroundColor:
-                                          FlutterFlowTheme.of(context).info,
-                                      headerTextStyle: FlutterFlowTheme.of(
-                                              context)
-                                          .headlineLarge
-                                          .override(
-                                            font: GoogleFonts.interTight(
-                                              fontWeight: FontWeight.w600,
-                                              fontStyle:
-                                                  FlutterFlowTheme.of(context)
-                                                      .headlineLarge
-                                                      .fontStyle,
-                                            ),
-                                            fontSize: 32.0,
-                                            letterSpacing: 0.0,
-                                            fontWeight: FontWeight.w600,
-                                            fontStyle:
-                                                FlutterFlowTheme.of(context)
-                                                    .headlineLarge
-                                                    .fontStyle,
-                                          ),
-                                      pickerBackgroundColor:
-                                          FlutterFlowTheme.of(context)
-                                              .secondaryBackground,
-                                      pickerForegroundColor:
-                                          FlutterFlowTheme.of(context)
-                                              .primaryText,
-                                      selectedDateTimeBackgroundColor:
-                                          FlutterFlowTheme.of(context).primary,
-                                      selectedDateTimeForegroundColor:
-                                          FlutterFlowTheme.of(context).info,
-                                      actionButtonForegroundColor:
-                                          FlutterFlowTheme.of(context)
-                                              .primaryText,
-                                      iconSize: 24.0,
-                                    );
-                                  },
-                                );
-                                if (_datePicked4Time != null) {
-                                  safeSetState(() {
-                                    _model.datePicked4 = DateTime(
-                                      (_model.horaAct ?? DateTime.now()).year,
-                                      (_model.horaAct ?? DateTime.now()).month,
-                                      (_model.horaAct ?? DateTime.now()).day,
-                                      _datePicked4Time.hour,
-                                      _datePicked4Time.minute,
-                                    );
-                                  });
-                                } else if (_model.datePicked4 != null) {
-                                  safeSetState(() {
-                                    _model.datePicked4 = _model.horaAct;
-                                  });
-                                }
-                                _model.horaAct = _model.datePicked4;
-                                safeSetState(() {});
-                              },
-                              child: Row(
-                                mainAxisSize: MainAxisSize.max,
-                                mainAxisAlignment:
-                                    (FFMainAxisAlignment.spaceBetween)
-                                        .flutterValue,
-                                children: [
-                                  Text(
-                                    dateTimeFormat("hh:mm a", _model.horaAct),
-                                    style: FlutterFlowTheme.of(context)
-                                        .bodyMedium
-                                        .override(
-                                          font: GoogleFonts.inter(
-                                            fontWeight:
-                                                FlutterFlowTheme.of(context)
-                                                    .bodyMedium
-                                                    .fontWeight,
-                                            fontStyle:
-                                                FlutterFlowTheme.of(context)
-                                                    .bodyMedium
-                                                    .fontStyle,
-                                          ),
-                                          letterSpacing: 0.0,
+                            child: Row(
+                              mainAxisSize: MainAxisSize.max,
+                              mainAxisAlignment:
+                                  (FFMainAxisAlignment.spaceBetween)
+                                      .flutterValue,
+                              children: [
+                                Text(
+                                  dateTimeFormat("hh:mm a", _model.horaAct),
+                                  style: FlutterFlowTheme.of(context)
+                                      .bodyMedium
+                                      .override(
+                                        font: GoogleFonts.inter(
                                           fontWeight:
                                               FlutterFlowTheme.of(context)
                                                   .bodyMedium
@@ -686,15 +528,22 @@ class _NuevaActividadWidgetState extends State<NuevaActividadWidget> {
                                                   .bodyMedium
                                                   .fontStyle,
                                         ),
-                                  ),
-                                  Icon(
-                                    Icons.schedule_sharp,
-                                    color: FlutterFlowTheme.of(context)
-                                        .primaryText,
-                                    size: 18.0,
-                                  ),
-                                ],
-                              ),
+                                        letterSpacing: 0.0,
+                                        fontWeight: FlutterFlowTheme.of(context)
+                                            .bodyMedium
+                                            .fontWeight,
+                                        fontStyle: FlutterFlowTheme.of(context)
+                                            .bodyMedium
+                                            .fontStyle,
+                                      ),
+                                ),
+                                Icon(
+                                  Icons.schedule_sharp,
+                                  color:
+                                      FlutterFlowTheme.of(context).primaryText,
+                                  size: 18.0,
+                                ),
+                              ],
                             ),
                           ),
                         ),
