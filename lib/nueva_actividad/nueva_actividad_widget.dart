@@ -419,7 +419,7 @@ class _NuevaActividadWidgetState extends State<NuevaActividadWidget> {
                                     _model.datePicked2 = getCurrentTimestamp;
                                   });
                                 }
-                                _model.fechaAct = _model.datePicked1;
+                                _model.fechaAct = _model.datePicked2;
                                 safeSetState(() {});
                               },
                               child: Row(
@@ -652,7 +652,7 @@ class _NuevaActividadWidgetState extends State<NuevaActividadWidget> {
                                     _model.datePicked4 = _model.horaAct;
                                   });
                                 }
-                                _model.horaAct = _model.datePicked2;
+                                _model.horaAct = _model.datePicked4;
                                 safeSetState(() {});
                               },
                               child: Row(
